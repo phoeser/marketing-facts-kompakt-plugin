@@ -1,0 +1,12 @@
+{
+  "name": "marketing-facts-kompakt",
+  "version": "1.0.0",
+  "description": "Evidenz-Check für Marketing-Weisheiten: rund 400 geprüfte Marketing-Studien von marketing-facts.de mit MFK-Score, Einschränkungen und Podcastfolgen. Nur lesend, ohne Anmeldung.",
+  "mcpServers": {
+    "marketing-facts-kompakt": {
+      "httpUrl": "https://mcp.marketing-facts.de/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

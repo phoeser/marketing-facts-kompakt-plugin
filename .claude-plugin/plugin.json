@@ -1,0 +1,14 @@
+{
+  "name": "marketing-facts-kompakt",
+  "version": "1.0.0",
+  "description": "Evidenz-Check für Marketing-Weisheiten: rund 400 geprüfte Marketing-Studien von marketing-facts.de mit Kernaussage, geprüften Zahlen, Einschränkungen und MFK-Score, dazu die Folgen des Podcasts. Nur lesend, ohne Anmeldung.",
+  "author": {
+    "name": "Paul Höser · Marketing Facts Kompakt",
+    "email": "phoeser@web.de",
+    "url": "https://marketing-facts.de"
+  },
+  "homepage": "https://marketing-facts.de",
+  "repository": "https://github.com/phoeser/marketing-facts-kompakt-plugin",
+  "license": "MIT",
+  "keywords": ["marketing", "studien", "evidenz", "werbewirkung", "attribution", "markenaufbau", "geo", "podcast", "deutsch"]
+}

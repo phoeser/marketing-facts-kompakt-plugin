@@ -1,0 +1,17 @@
+{
+  "name": "marketing-facts-kompakt",
+  "owner": {
+    "name": "Paul Höser · Marketing Facts Kompakt",
+    "email": "phoeser@web.de"
+  },
+  "metadata": {
+    "description": "Offizieller Marketplace von Marketing Facts Kompakt: Evidenz-Check für Marketing-Weisheiten."
+  },
+  "plugins": [
+    {
+      "name": "marketing-facts-kompakt",
+      "source": "./",
+      "description": "Evidenz-Check für Marketing-Weisheiten mit rund 400 geprüften Studien, MFK-Score und Podcastfolgen von marketing-facts.de."
+    }
+  ]
+}
