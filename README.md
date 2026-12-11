@@ -1,12 +1,12 @@
 # Marketing Facts Kompakt für Claude und Gemini
 
-Evidenz-Check für Marketing-Weisheiten direkt im KI-Assistenten. Das Plugin verbindet Claude bzw. Gemini mit der Studiendatenbank von [marketing-facts.de](https://marketing-facts.de/studien/): rund 400 geprüfte Marketing-Studien mit deutscher Kernaussage, geprüften Zahlen, Einschränkungen, Interessenlage und dem **MFK-Score**, dazu die Folgen des Podcasts „Marketing Facts Kompakt".
+Evidenz-Check für Marketing-Weisheiten direkt im KI-Assistenten. Das Plugin verbindet Claude bzw. Gemini mit der Studiendatenbank von [marketing-facts.de](https://marketing-facts.de/studien/): über 500 geprüfte Marketing-Studien mit deutscher Kernaussage, geprüften Zahlen, Einschränkungen, Interessenlage und dem **MFK-Score**, dazu die Folgen des Podcasts „Marketing Facts Kompakt" mit einem Beleg für jede Aussage und ein Marketing-Glossar mit rund 90 Fachbegriffen.
 
-*English summary: Read-only access to the German marketing evidence database marketing-facts.de — about 400 vetted marketing studies rated with the MFK-Score (robustness of the evidence, not whether a result is good), plus podcast episodes. No account, no API key.*
+*English summary: Read-only access to the German marketing evidence database marketing-facts.de — over 500 vetted marketing studies rated with the MFK-Score (robustness of the evidence, not whether a result is good), podcast episodes with a source for every claim, and a marketing glossary. No account, no API key.*
 
 ## Was drin ist
 
-- **Remote-MCP-Server** `https://mcp.marketing-facts.de/mcp` — sechs Werkzeuge, alle nur lesend, keine Anmeldung
+- **Remote-MCP-Server** `https://mcp.marketing-facts.de/mcp` — elf Werkzeuge, alle nur lesend, keine Anmeldung
 - **Skill „Marketing-Studien einordnen"** (Claude) bzw. **GEMINI.md** (Gemini) — sagt dem Assistenten, wie er nachschlägt und den Score richtig liest
 - **Befehle** `/mfk-check`, `/mfk-mythen`, `/mfk-folge` (Claude)
 
@@ -18,6 +18,11 @@ Evidenz-Check für Marketing-Weisheiten direkt im KI-Assistenten. Das Plugin ver
 | `mfk_search_podcast` | Podcastfolgen suchen |
 | `mfk_get_folge` | Eine Folge mit Quellen und den bewerteten Studien |
 | `mfk_get_methodik` | Wie der MFK-Score entsteht und wie man richtig zitiert |
+| `mfk_get_belege` | Zu jeder Aussage einer Folge der Beleg mit Link und Evidenzstufe |
+| `mfk_compare_studien` | Zwei bis vier Studien nebeneinander, alle Score-Achsen |
+| `mfk_search_begriffe` | Marketing-Glossar durchsuchen |
+| `mfk_get_begriff` | Einen Fachbegriff mit Verwechslung, Studien und Folgen |
+| `mfk_get_zitierregeln` | Kurzfassung, wie man Studien, Folgen und Begriffe zitiert |
 
 ## Installation
 

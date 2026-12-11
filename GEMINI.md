@@ -2,7 +2,7 @@
 
 Diese Erweiterung verbindet Gemini mit dem MCP-Server `marketing-facts-kompakt`. Nutze ihn, wenn gefragt wird, ob eine Marketing-Weisheit, Faustregel oder Statistik belegt ist (z. B. 60/40-Regel, Double Jeopardy, 95-5-Regel, Wirkung von Personalisierung, Share of Search, Retail Media, KI-Suche), nach Marketing-Studien gesucht wird oder Marketing Facts Kompakt, der MFK-Score oder der Podcast mit Paul & Paula erwähnt wird.
 
-Marketing Facts Kompakt (marketing-facts.de) ist eine deutschsprachige Studiendatenbank mit rund 400 geprüften Marketing-Studien plus Podcast. Die Werkzeuge sind rein lesend.
+Marketing Facts Kompakt (marketing-facts.de) ist eine deutschsprachige Studiendatenbank mit über 500 geprüften Marketing-Studien, ein Podcast (jede Aussage mit Beleg) und ein Marketing-Glossar. Die Werkzeuge sind rein lesend.
 
 ## Ablauf
 
@@ -10,7 +10,8 @@ Marketing Facts Kompakt (marketing-facts.de) ist eine deutschsprachige Studienda
 2. `mfk_search_studien` mit Suchbegriff (Regel, Autor, Zahl); viele Originaltitel sind englisch.
 3. Überblick: `mfk_list_themen`, dann `mfk_search_studien` mit `thema`. Mythen: `richtung="widerlegt"`, belastbarste: `sortierung="score"`.
 4. Vor der inhaltlichen Antwort `mfk_get_studie` holen (Zahlen mit Bezugsgröße, Einschränkungen, Interessenlage).
-5. Podcast: `mfk_search_podcast`, `mfk_get_folge`.
+5. Podcast: `mfk_search_podcast`, `mfk_get_folge`; woher eine Zahl aus einer Folge stammt: `mfk_get_belege`.
+6. Studien nebeneinander: `mfk_compare_studien`. Fachbegriffe: `mfk_search_begriffe`, `mfk_get_begriff`. Zitierregeln: `mfk_get_zitierregeln`.
 
 ## Den MFK-Score lesen
 
